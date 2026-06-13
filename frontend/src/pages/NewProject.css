@@ -1,0 +1,12 @@
+.new-project-form {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+.form-row .form-field { flex: 1; }

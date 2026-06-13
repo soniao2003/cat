@@ -1,0 +1,25 @@
+{
+  "name": "cat-tool-backend",
+  "version": "1.0.0",
+  "description": "CAT Tool Backend API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "better-sqlite3": "^9.4.3",
+    "uuid": "^9.0.0",
+    "nspell": "^2.1.5",
+    "dictionary-pl": "^2.3.0",
+    "dictionary-de": "^2.3.0",
+    "dictionary-fr": "^2.3.0",
+    "dictionary-es": "^2.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
